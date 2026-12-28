@@ -2,6 +2,7 @@
 //                                              node build.mjs --preview  -> preview/ (every page inside one file)
 import { readFile, writeFile, mkdir, rm, cp, access } from 'node:fs/promises';
 import path from 'node:path';
+import { createHash } from 'node:crypto';
 
 const PREVIEW = process.argv.includes('--preview');
 const OUT = process.argv.find((a) => a.startsWith('--out='))?.slice(6) ?? (PREVIEW ? 'preview' : 'dist');
@@ -23,6 +24,9 @@ for (const slug of ['landing', 'work', 'about-me', 'the-vault', 'contact', ...al
 // A project without a page yet simply does not show up.
 let projects = allProjects.filter((p) => pages[p.slug] && !p.hidden);
 const BASE = PREVIEW ? '' : site.base;
+// a new address for every change, so a returning visitor never gets new pages with an old, stored style or script
+const stamp = async (f) => (PREVIEW ? '' : `?v=${createHash('sha1').update(await readFile(f)).digest('hex').slice(0, 8)}`);
+const VERSION = { css: await stamp('src/style.css'), js: await stamp('src/main.js') };
 
 /* ---- two languages: the pages are written in English, content/vi.json holds the Vietnamese for every line ---- */
 let lang = 'en';
@@ -214,7 +218,7 @@ ${PREVIEW ? '<meta name="claude:search" content="Private preview of a graphic de
 <meta name="theme-color" content="#fbf8f4">
 <link rel="icon" href="${BASE}icon.svg" type="image/svg+xml">
 <link rel="preload" href="${BASE}fonts/big-shoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${BASE}style.css">
+<link rel="stylesheet" href="${BASE}style.css${VERSION.css}">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="${isCase(slug) ? 'case' : ''}">
@@ -223,12 +227,12 @@ ${PREVIEW ? '<meta name="claude:search" content="Private preview of a graphic de
 <header>
 <div class="blend b1" aria-hidden="true">${bar()}</div><div class="blend b2" aria-hidden="true">${bar()}</div><div class="blend b3" aria-hidden="true">${bar()}</div><div class="blend b4" aria-hidden="true">${bar()}</div>
 <p class="corner left">${site.topLeft}</p><p class="corner right">${site.topRight}</p>
-${PREVIEW ? '' : `<nav class="lang" aria-label="Language">${['en', 'vi'].map((l) => `<a href="${inLang(l, () => url(slug))}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''} aria-label="${l === 'en' ? 'English' : 'Tiếng Việt'}">${l.toUpperCase()}</a>`).join('<span aria-hidden="true">/</span>')}</nav>`}
+${PREVIEW ? '' : `<nav class="lang" aria-label="Language">${['en', 'vi'].map((l) => `<a href="${inLang(l, () => url(slug))}" hreflang="${l}" lang="${l}" data-lang="${l}"${l === lang ? ' aria-current="true"' : ''} aria-label="${l === 'en' ? 'English' : 'Tiếng Việt'}">${l.toUpperCase()}</a>`).join('')}</nav>`}
 <a class="home" href="${url('landing')}" aria-label="${site.name}, home"></a>
 <nav id="mid" aria-label="Main">${bar(true).replace(/^.*?<\/svg><\/div>/s, '')}</nav>
 </header>
 ${extra}
-<script src="${BASE}main.js" type="module" onerror="document.documentElement.classList.remove('js')"></script>
+<script src="${BASE}main.js${VERSION.js}" type="module" onerror="document.documentElement.classList.remove('js')"></script>
 </body>
 </html>
 `;
