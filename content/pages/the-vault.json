@@ -14,7 +14,7 @@
    "id": "rice-bags",
    "items": [
     { "t": "title", "x": 820, "y": 84, "w": 546, "h": 120, "size": 150, "text": "RICE BAGS", "lh": 0.8 },
-    { "t": "text", "x": 824, "y": 232, "w": 400, "h": 38, "size": 12, "text": "PACKAGING FOR DUONG VU RICE AND TRI MAI FOOD.", "wrap": true },
+    { "t": "text", "x": 824, "y": 232, "w": 400, "h": 38, "size": 12, "text": "PACKAGING FOR DUONG VU RICE.", "wrap": true },
     { "t": "img", "x": 1414, "y": 48, "w": 603.2, "h": 402, "img": "vault/linen", "strip": "row17" },
     { "t": "img", "x": 2029.2, "y": 48, "w": 321.6, "h": 402, "img": "vault/paper", "strip": "row17" },
     { "t": "img", "x": 2362.8, "y": 48, "w": 335.2, "h": 402, "img": "vault/sack", "strip": "row17" },
@@ -22,22 +22,21 @@
     { "t": "img", "x": 216.8, "y": 498, "w": 204.8, "h": 402, "img": "vault/rice-st25-olive", "strip": "row18" },
     { "t": "img", "x": 433.6, "y": 498, "w": 270, "h": 402, "img": "vault/rice-st25-green", "strip": "row18" },
     { "t": "img", "x": 715.6, "y": 498, "w": 204.4, "h": 402, "img": "vault/rice-st25-blue", "strip": "row18" },
-    { "t": "img", "x": 932, "y": 498, "w": 204.4, "h": 402, "img": "vault/rice-st24-tri-mai", "strip": "row18" },
-    { "t": "img", "x": 1148.4, "y": 498, "w": 321.6, "h": 402, "img": "vault/paper2", "strip": "row18" }
+    { "t": "img", "x": 932, "y": 498, "w": 321.6, "h": 402, "img": "vault/paper2", "strip": "row18" }
    ],
    "width": 1542
   },
   {
    "id": "crochi",
    "items": [
-    { "t": "title", "x": 0, "y": 744, "w": 393, "h": 120, "size": 150, "text": "CROCHI", "lh": 0.8 },
-    { "t": "text", "x": 4, "y": 682, "w": 400, "h": 38, "size": 12, "text": "LAUNCH POSTS FOR SOKO’S CROCHI: HALF CROISSANT, HALF MOCHI. 2025.", "wrap": true },
+    { "t": "title", "x": -216.4, "y": 744, "w": 393, "h": 120, "size": 150, "text": "CROCHI", "lh": 0.8 },
+    { "t": "text", "x": -212.4, "y": 682, "w": 400, "h": 38, "size": 12, "text": "LAUNCH POSTS FOR SOKO’S CROCHI: HALF CROISSANT, HALF MOCHI. 2025.", "wrap": true },
     { "t": "img", "x": 1228, "y": 48, "w": 321.6, "h": 402, "img": "vault/crox" },
     { "t": "img", "x": 1561.6, "y": 48, "w": 319.6, "h": 402, "img": "vault/cro0" },
-    { "t": "img", "x": 452, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro1", "strip": "row20" },
-    { "t": "img", "x": 773.6, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro2", "strip": "row20" },
-    { "t": "img", "x": 1095.2, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro3", "strip": "row20" },
-    { "t": "img", "x": 1416.8, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro4", "strip": "row20" }
+    { "t": "img", "x": 235.6, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro1", "strip": "row20" },
+    { "t": "img", "x": 557.2, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro2", "strip": "row20" },
+    { "t": "img", "x": 878.8, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro3", "strip": "row20" },
+    { "t": "img", "x": 1200.4, "y": 498, "w": 321.6, "h": 402, "img": "vault/cro4", "strip": "row20" }
    ],
    "width": 1810.4
   },
@@ -48,22 +47,22 @@
     { "t": "text", "x": 146.8, "y": 232, "w": 400, "h": 38, "size": 12, "text": "BRANDING AND WEBSITE FOR AN ONLINE MUSIC SCHOOL. 2025.", "wrap": true },
     { "t": "img", "x": 765.8, "y": 48, "w": 536, "h": 402, "img": "vault/imac2" },
     { "t": "img", "x": 1313.8, "y": 48, "w": 404.8, "h": 402, "img": "vault/iph3" },
-    { "t": "img", "x": 0, "y": 498, "w": 536, "h": 402, "img": "vault/imac1", "strip": "row22" },
-    { "t": "img", "x": 548, "y": 498, "w": 536, "h": 402, "img": "vault/tab1", "strip": "row22" },
-    { "t": "img", "x": 1096, "y": 498, "w": 268, "h": 402, "img": "vault/iph1", "strip": "row22" }
+    { "t": "img", "x": -216.4, "y": 498, "w": 536, "h": 402, "img": "vault/imac1", "strip": "row22" },
+    { "t": "img", "x": 331.6, "y": 498, "w": 536, "h": 402, "img": "vault/tab1", "strip": "row22" },
+    { "t": "img", "x": 879.6, "y": 498, "w": 268, "h": 402, "img": "vault/iph1", "strip": "row22" }
    ],
    "width": 1436
   },
   {
    "id": "cocktail-nights",
    "items": [
-    { "t": "title", "x": 0, "y": 744, "w": 927, "h": 120, "size": 150, "text": "COCKTAIL NIGHTS", "lh": 0.8 },
-    { "t": "text", "x": 4, "y": 682, "w": 400, "h": 38, "size": 12, "text": "POSTERS AND MENUS FOR GUEST SHIFTS, COCKTAIL EVENTS AND DRINK BRANDS, WITH ALCHEMY ASIA.", "wrap": true },
+    { "t": "title", "x": -216.4, "y": 744, "w": 927, "h": 120, "size": 150, "text": "COCKTAIL NIGHTS", "lh": 0.8 },
+    { "t": "text", "x": -212.4, "y": 682, "w": 400, "h": 38, "size": 12, "text": "POSTERS AND MENUS FOR GUEST SHIFTS, COCKTAIL EVENTS AND DRINK BRANDS, WITH ALCHEMY ASIA.", "wrap": true },
     { "t": "img", "x": 354.6, "y": 48, "w": 321.6, "h": 402, "img": "vault/bainhay" },
     { "t": "img", "x": 688.2, "y": 48, "w": 536, "h": 402, "img": "vault/menus" },
-    { "t": "img", "x": 975, "y": 498, "w": 321.6, "h": 402, "img": "vault/aperol" }
+    { "t": "img", "x": 758.6, "y": 498, "w": 321.6, "h": 402, "img": "vault/aperol" }
    ],
-   "width": 1356.6
+   "width": 1284
   }
  ]
 }
