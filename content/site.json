@@ -18,5 +18,5 @@
     { "name": "THE VAULT", "slug": "the-vault" },
     { "name": "CONTACT", "slug": "contact" }
   ],
-  "landingProjects": ["hatch", "tay-huyen", "zip"]
+  "landingProjects": ["mua", "hatch", "tay-huyen", "zip"]
 }
