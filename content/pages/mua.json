@@ -127,19 +127,15 @@
     { "t": "img", "x": 4883.2, "y": 469.2, "w": 344.6, "h": 430.8, "img": "mua/vina2", "strip": "row11" },
     { "t": "img", "x": 5239.8, "y": 469.2, "w": 344.6, "h": 430.8, "img": "mua/vina3", "strip": "row11" },
     { "t": "img", "x": 5596.4, "y": 68, "w": 665.6, "h": 832, "img": "mua/lastbite" },
-    { "t": "img", "x": 6274, "y": 68, "w": 279.3, "h": 372.4, "img": "mua/jar1" },
-    { "t": "img", "x": 6565.3, "y": 68, "w": 279.3, "h": 372.4, "img": "mua/jar2" },
-    { "t": "img", "x": 6274, "y": 452.4, "w": 306.6, "h": 447.6, "img": "mua/harvest" },
-    { "t": "img", "x": 6592.6, "y": 452.4, "w": 252, "h": 447.6, "img": "mua/fireinvite" },
-    { "t": "title", "x": 6945, "y": 104, "w": 379, "h": 51, "size": 64, "text": "MÙA TUYỀN LÂM", "lh": 0.95 },
-    { "t": "text", "x": 7372, "y": 112, "w": 400, "h": 42, "size": 13, "text": "FIVE COLOURS OF ĐÀ LẠT, WRITTEN AS ONE SENTENCE ACROSS FIVE POSTS.", "wrap": true },
-    { "t": "img", "x": 6945, "y": 260, "w": 512, "h": 640, "img": "mua/lam11", "strip": "lam" },
-    { "t": "img", "x": 7469, "y": 260, "w": 512, "h": 640, "img": "mua/lam12", "strip": "lam" },
-    { "t": "img", "x": 7993, "y": 260, "w": 512, "h": 640, "img": "mua/lam13", "strip": "lam" },
-    { "t": "img", "x": 8517, "y": 260, "w": 512, "h": 640, "img": "mua/lam14", "strip": "lam" },
-    { "t": "img", "x": 9041, "y": 260, "w": 512, "h": 640, "img": "mua/lam15", "strip": "lam" }
+    { "t": "title", "x": 6362.4, "y": 104, "w": 379, "h": 51, "size": 64, "text": "MÙA TUYỀN LÂM", "lh": 0.95 },
+    { "t": "text", "x": 6789.4, "y": 112, "w": 400, "h": 42, "size": 13, "text": "FIVE COLOURS OF ĐÀ LẠT, WRITTEN AS ONE SENTENCE ACROSS FIVE POSTS.", "wrap": true },
+    { "t": "img", "x": 6362.4, "y": 260, "w": 512, "h": 640, "img": "mua/lam11", "strip": "lam" },
+    { "t": "img", "x": 6886.4, "y": 260, "w": 512, "h": 640, "img": "mua/lam12", "strip": "lam" },
+    { "t": "img", "x": 7410.4, "y": 260, "w": 512, "h": 640, "img": "mua/lam13", "strip": "lam" },
+    { "t": "img", "x": 7934.4, "y": 260, "w": 512, "h": 640, "img": "mua/lam14", "strip": "lam" },
+    { "t": "img", "x": 8458.4, "y": 260, "w": 512, "h": 640, "img": "mua/lam15", "strip": "lam" }
    ],
-   "width": 9685
+   "width": 9102
   },
   {
    "id": "sando",
