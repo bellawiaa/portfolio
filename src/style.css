@@ -218,6 +218,7 @@ html,body{height:100%;overflow:hidden}
 .fig img{height:calc(372*var(--u))}
 .fig figcaption{margin:calc(11*var(--u)) 0;white-space:nowrap;line-height:1.6}
 .quote{position:relative;flex:none;height:100%;padding:calc(104*var(--u)) calc(140*var(--u)) 0;width:calc(3242*var(--u))}
+:lang(vi) .quote{width:calc(2380*var(--u))}
 .quote p{font-size:calc(150*var(--u));line-height:1;white-space:nowrap}
 .quote p span{position:absolute;left:calc(140*var(--u));top:calc(90*var(--u))}.quote p span+span{top:auto;bottom:calc(20*var(--u))}
 .quote footer{position:absolute;left:calc(1896*var(--u));top:calc(104*var(--u));color:var(--ink)}
