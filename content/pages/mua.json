@@ -1,0 +1,202 @@
+{
+ "title": "Mùa",
+ "description": "Seasonal menus, food photography, social posts and Tết packaging for Mùa Craft Sake, by Bella Bui.",
+ "sections": [
+  {
+   "id": "intro",
+   "label": "",
+   "items": [
+    { "t": "title", "x": 216, "y": 130, "w": 689, "h": 328, "size": 410, "text": "MÙA", "color": "#f48432", "lh": 0.95 },
+    { "t": "text", "x": 216, "y": 784, "w": 400, "h": 84, "size": 13, "text": "MÙA MEANS SEASON. IT BREWS CRAFT SAKE IN VIETNAM AND COOKS AROUND IT, SO WHEN THE SEASON CHANGES, THE MENU CHANGES, AND THE POSTS CHANGE WITH IT.", "wrap": true },
+    {
+     "t": "facts",
+     "x": 684,
+     "y": 820,
+     "w": 420,
+     "h": 0,
+     "rows": [
+      {
+       "label": "WHAT",
+       "text": "FOOD PHOTOGRAPHY, SOCIAL POSTS AND TẾT PACKAGING"
+      },
+      {
+       "label": "WHEN",
+       "text": "JUNE 2026 TO NOW"
+      },
+      {
+       "label": "ROLE",
+       "text": "GRAPHIC DESIGNER, FULL-TIME"
+      }
+     ]
+    },
+    { "t": "logos", "x": 764, "y": 834, "w": 68.9, "h": 30, "apps": [ "Illustrator", "Photoshop" ] },
+    { "t": "img", "x": 1164, "y": 68, "w": 1285, "h": 832, "img": "mua/h5545" }
+   ],
+   "width": 2581
+  },
+  {
+   "id": "seasonal-menu",
+   "label": "SEASONAL MENU",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 532, "h": 332, "size": 190, "text": "EAT THE\nSEASON", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 826, "w": 400, "h": 42, "size": 13, "text": "THREE SEASONAL MENUS, EACH WITH ITS OWN LIGHT.", "wrap": true },
+    { "t": "title", "x": 612, "y": 695, "w": 209, "h": 173, "size": 64, "text": "SUMMER\nAUTUMN\n2026", "lh": 0.95 },
+    { "t": "img", "x": 857, "y": 68, "w": 548.5, "h": 832, "img": "mua/key-visual-summer-autumn" },
+    { "t": "img", "x": 1417.5, "y": 68, "w": 548.5, "h": 832, "img": "mua/menu-summer-autumn" },
+    { "t": "img", "x": 1978, "y": 68, "w": 319, "h": 425.9, "img": "mua/h5560", "strip": "row0" },
+    { "t": "img", "x": 2309, "y": 68, "w": 319, "h": 425.9, "img": "mua/h5624", "strip": "row0" },
+    { "t": "img", "x": 2640, "y": 68, "w": 568.5, "h": 425.9, "img": "mua/h5660", "strip": "row0" },
+    { "t": "img", "x": 3220.5, "y": 68, "w": 319, "h": 425.9, "img": "mua/h5725", "strip": "row0" },
+    { "t": "img", "x": 1978, "y": 505.9, "w": 332.6, "h": 394.1, "img": "mua/h5686", "strip": "row1" },
+    { "t": "img", "x": 2322.7, "y": 505.9, "w": 295.2, "h": 394.1, "img": "mua/h5775", "strip": "row1" },
+    { "t": "img", "x": 2629.9, "y": 505.9, "w": 295.2, "h": 394.1, "img": "mua/h5822", "strip": "row1" },
+    { "t": "img", "x": 2937.1, "y": 505.9, "w": 295.2, "h": 394.1, "img": "mua/h5874", "strip": "row1" },
+    { "t": "img", "x": 3244.3, "y": 505.9, "w": 295.2, "h": 394.1, "img": "mua/h5863", "strip": "row1" },
+    { "t": "title", "x": 3611.5, "y": 695, "w": 198, "h": 173, "size": 64, "text": "AUTUMN\nWINTER\n2026", "lh": 0.95 },
+    { "t": "img", "x": 3845.5, "y": 68, "w": 548.5, "h": 832, "img": "mua/key-visual-autumn-winter" },
+    { "t": "img", "x": 4406, "y": 68, "w": 548.5, "h": 832, "img": "mua/menu-autumn-winter" },
+    { "t": "img", "x": 4966, "y": 68, "w": 1248, "h": 832, "img": "mua/d2562" },
+    { "t": "img", "x": 6226, "y": 68, "w": 268, "h": 401.8, "img": "mua/d2331", "strip": "row2" },
+    { "t": "img", "x": 6506, "y": 68, "w": 268, "h": 401.8, "img": "mua/d2355", "strip": "row2" },
+    { "t": "img", "x": 6786, "y": 68, "w": 602.7, "h": 401.8, "img": "mua/d2399", "strip": "row2" },
+    { "t": "img", "x": 7400.7, "y": 68, "w": 268, "h": 401.8, "img": "mua/d2541", "strip": "row2" },
+    { "t": "img", "x": 6226, "y": 481.8, "w": 278.9, "h": 418.2, "img": "mua/d2585", "strip": "row3" },
+    { "t": "img", "x": 6516.9, "y": 481.8, "w": 278.9, "h": 418.2, "img": "mua/d2464", "strip": "row3" },
+    { "t": "img", "x": 6807.9, "y": 481.8, "w": 278.9, "h": 418.2, "img": "mua/d2536", "strip": "row3" },
+    { "t": "img", "x": 7098.8, "y": 481.8, "w": 278.9, "h": 418.2, "img": "mua/d2303", "strip": "row3" },
+    { "t": "img", "x": 7389.8, "y": 481.8, "w": 278.9, "h": 418.2, "img": "mua/d2500", "strip": "row3" },
+    { "t": "title", "x": 7741, "y": 695, "w": 266, "h": 173, "size": 64, "text": "CHRISTMAS\nNEW YEAR\n2026", "lh": 0.95 },
+    { "t": "img", "x": 8043, "y": 68, "w": 555, "h": 832, "img": "mua/key-visual-christmas" },
+    { "t": "img", "x": 8610, "y": 68, "w": 554.5, "h": 832, "img": "mua/menu-christmas" },
+    { "t": "img", "x": 9176.5, "y": 68, "w": 555, "h": 832, "img": "mua/menu-new-year" },
+    { "t": "img", "x": 9743.5, "y": 68, "w": 624, "h": 832, "img": "mua/x8582" },
+    { "t": "img", "x": 10379.5, "y": 68, "w": 329.7, "h": 439.6, "img": "mua/x8445", "strip": "row4" },
+    { "t": "img", "x": 10721.2, "y": 68, "w": 329.7, "h": 439.6, "img": "mua/x8478", "strip": "row4" },
+    { "t": "img", "x": 11062.9, "y": 68, "w": 329.7, "h": 439.6, "img": "mua/x8502", "strip": "row4" },
+    { "t": "img", "x": 11404.5, "y": 68, "w": 329.7, "h": 439.6, "img": "mua/x8611", "strip": "row4" },
+    { "t": "img", "x": 11746.2, "y": 68, "w": 329.7, "h": 439.6, "img": "mua/x8559", "strip": "row4" },
+    { "t": "img", "x": 10379.5, "y": 519.6, "w": 285.3, "h": 380.4, "img": "mua/x8667", "strip": "row5" },
+    { "t": "img", "x": 10676.8, "y": 519.6, "w": 507.1, "h": 380.4, "img": "mua/x8720", "strip": "row5" },
+    { "t": "img", "x": 11195.9, "y": 519.6, "w": 285.3, "h": 380.4, "img": "mua/x8730", "strip": "row5" },
+    { "t": "img", "x": 11493.3, "y": 519.6, "w": 285.3, "h": 380.4, "img": "mua/x8683", "strip": "row5" },
+    { "t": "img", "x": 11790.6, "y": 519.6, "w": 285.3, "h": 380.4, "img": "mua/x8700", "strip": "row5" }
+   ],
+   "width": 12208
+  },
+  {
+   "id": "drinks",
+   "label": "DRINKS",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 693, "h": 332, "size": 190, "text": "SEASONAL\nPOURS", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 847, "w": 400, "h": 21, "size": 13, "text": "THE SEASONAL DRINK: JASMINE LOTUS.", "wrap": true },
+    { "t": "img", "x": 773, "y": 68, "w": 665.6, "h": 832, "img": "mua/j1" },
+    { "t": "img", "x": 1450.6, "y": 68, "w": 240.4, "h": 320.5, "img": "mua/jp2", "strip": "row6" },
+    { "t": "img", "x": 1703, "y": 68, "w": 256.4, "h": 320.5, "img": "mua/j3", "strip": "row6" },
+    { "t": "img", "x": 1971.4, "y": 68, "w": 240.4, "h": 320.5, "img": "mua/jp7", "strip": "row6" },
+    { "t": "img", "x": 1450.6, "y": 400.5, "w": 374.6, "h": 499.5, "img": "mua/jp1" },
+    { "t": "img", "x": 1837.2, "y": 400.5, "w": 374.6, "h": 499.5, "img": "mua/jp6" }
+   ],
+   "width": 2344
+  },
+  {
+   "id": "posts",
+   "label": "POSTS",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 598, "h": 332, "size": 190, "text": "DRAW IT,\nPOST IT", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 805, "w": 400, "h": 63, "size": 13, "text": "WEEKLY OFFERS, NEW BOTTLES, GUEST CHEFS, CHRISTMAS. EVERY POST GETS ITS OWN DRAWING, TYPE OR BOTH.", "wrap": true },
+    { "t": "img", "x": 678, "y": 68, "w": 665.6, "h": 832, "img": "mua/ocblue" },
+    { "t": "img", "x": 1355.6, "y": 68, "w": 411.5, "h": 411.5, "img": "mua/daily1", "strip": "row8" },
+    { "t": "img", "x": 1779.1, "y": 68, "w": 411.5, "h": 411.5, "img": "mua/daily2", "strip": "row8" },
+    { "t": "img", "x": 2202.6, "y": 68, "w": 411.5, "h": 411.5, "img": "mua/daily3", "strip": "row8" },
+    { "t": "img", "x": 2626.1, "y": 68, "w": 411.5, "h": 411.5, "img": "mua/daily4", "strip": "row8" },
+    { "t": "img", "x": 1355.6, "y": 491.5, "w": 326.8, "h": 408.5, "img": "mua/ocorange", "strip": "row9" },
+    { "t": "img", "x": 1694.4, "y": 491.5, "w": 326.8, "h": 408.5, "img": "mua/origin", "strip": "row9" },
+    { "t": "img", "x": 2033.2, "y": 491.5, "w": 326.8, "h": 408.5, "img": "mua/kick", "strip": "row9" },
+    { "t": "img", "x": 2372, "y": 491.5, "w": 326.8, "h": 408.5, "img": "mua/handpicked", "strip": "row9" },
+    { "t": "img", "x": 2710.8, "y": 491.5, "w": 326.8, "h": 408.5, "img": "mua/crate", "strip": "row9" },
+    { "t": "img", "x": 3049.6, "y": 68, "w": 665.6, "h": 832, "img": "mua/candy" },
+    { "t": "img", "x": 3727.2, "y": 68, "w": 311.4, "h": 389.2, "img": "mua/bottle2", "strip": "row10" },
+    { "t": "img", "x": 4050.6, "y": 68, "w": 311.4, "h": 389.2, "img": "mua/bottle3", "strip": "row10" },
+    { "t": "img", "x": 4374, "y": 68, "w": 311.4, "h": 389.2, "img": "mua/bottle4", "strip": "row10" },
+    { "t": "img", "x": 4697.4, "y": 68, "w": 311.4, "h": 389.2, "img": "mua/bottle5", "strip": "row10" },
+    { "t": "img", "x": 5020.8, "y": 68, "w": 259.6, "h": 389.2, "img": "mua/combo", "strip": "row10" },
+    { "t": "img", "x": 5292.4, "y": 68, "w": 291.9, "h": 389.2, "img": "mua/sips", "strip": "row10" },
+    { "t": "img", "x": 3727.2, "y": 469.2, "w": 344.6, "h": 430.8, "img": "mua/onion", "strip": "row11" },
+    { "t": "img", "x": 4083.8, "y": 469.2, "w": 430.8, "h": 430.8, "img": "mua/winter", "strip": "row11" },
+    { "t": "img", "x": 4526.6, "y": 469.2, "w": 344.6, "h": 430.8, "img": "mua/vina1", "strip": "row11" },
+    { "t": "img", "x": 4883.2, "y": 469.2, "w": 344.6, "h": 430.8, "img": "mua/vina2", "strip": "row11" },
+    { "t": "img", "x": 5239.8, "y": 469.2, "w": 344.6, "h": 430.8, "img": "mua/vina3", "strip": "row11" },
+    { "t": "img", "x": 5596.4, "y": 68, "w": 665.6, "h": 832, "img": "mua/lastbite" },
+    { "t": "img", "x": 6274, "y": 68, "w": 279.3, "h": 372.4, "img": "mua/jar1" },
+    { "t": "img", "x": 6565.3, "y": 68, "w": 279.3, "h": 372.4, "img": "mua/jar2" },
+    { "t": "img", "x": 6274, "y": 452.4, "w": 306.6, "h": 447.6, "img": "mua/harvest" },
+    { "t": "img", "x": 6592.6, "y": 452.4, "w": 252, "h": 447.6, "img": "mua/fireinvite" },
+    { "t": "title", "x": 6945, "y": 104, "w": 379, "h": 51, "size": 64, "text": "MÙA TUYỀN LÂM", "lh": 0.95 },
+    { "t": "text", "x": 7372, "y": 112, "w": 400, "h": 42, "size": 13, "text": "FIVE COLOURS OF ĐÀ LẠT, WRITTEN AS ONE SENTENCE ACROSS FIVE POSTS.", "wrap": true },
+    { "t": "img", "x": 6945, "y": 260, "w": 512, "h": 640, "img": "mua/lam11", "strip": "lam" },
+    { "t": "img", "x": 7469, "y": 260, "w": 512, "h": 640, "img": "mua/lam12", "strip": "lam" },
+    { "t": "img", "x": 7993, "y": 260, "w": 512, "h": 640, "img": "mua/lam13", "strip": "lam" },
+    { "t": "img", "x": 8517, "y": 260, "w": 512, "h": 640, "img": "mua/lam14", "strip": "lam" },
+    { "t": "img", "x": 9041, "y": 260, "w": 512, "h": 640, "img": "mua/lam15", "strip": "lam" }
+   ],
+   "width": 9685
+  },
+  {
+   "id": "sando",
+   "label": "SANDO",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 929, "h": 332, "size": 190, "text": "SANDO NEVER\nBETRAYS", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 826, "w": 400, "h": 42, "size": 13, "text": "MÙA SANDO IS THE LOUD LITTLE SIBLING: RED, YELLOW AND JOKES ABOUT SANDWICHES.", "wrap": true },
+    { "t": "img", "x": 1009, "y": 68, "w": 665.6, "h": 832, "img": "mua/sscooter" },
+    { "t": "img", "x": 1686.6, "y": 68, "w": 376.8, "h": 471, "img": "mua/scalc", "strip": "row15" },
+    { "t": "img", "x": 2075.4, "y": 68, "w": 376.8, "h": 471, "img": "mua/sfriend", "strip": "row15" },
+    { "t": "img", "x": 2464.2, "y": 68, "w": 376.8, "h": 471, "img": "mua/sface", "strip": "row15" },
+    { "t": "img", "x": 2853, "y": 68, "w": 376.8, "h": 471, "img": "mua/slove", "strip": "row15" },
+    { "t": "img", "x": 3241.9, "y": 68, "w": 471, "h": 471, "img": "mua/sany", "strip": "row15" },
+    { "t": "img", "x": 1686.6, "y": 551, "w": 279.2, "h": 349, "img": "mua/sbasic", "strip": "row16" },
+    { "t": "img", "x": 1977.8, "y": 551, "w": 279.2, "h": 349, "img": "mua/scomtam", "strip": "row16" },
+    { "t": "img", "x": 2269, "y": 551, "w": 279.2, "h": 349, "img": "mua/singred", "strip": "row16" },
+    { "t": "img", "x": 2560.2, "y": 551, "w": 279.2, "h": 349, "img": "mua/slunch", "strip": "row16" },
+    { "t": "img", "x": 2851.3, "y": 551, "w": 279.2, "h": 349, "img": "mua/sbo", "strip": "row16" },
+    { "t": "img", "x": 3142.5, "y": 551, "w": 279.2, "h": 349, "img": "mua/segg", "strip": "row16" },
+    { "t": "img", "x": 3433.7, "y": 551, "w": 279.2, "h": 349, "img": "mua/shoney", "strip": "row16" }
+   ],
+   "width": 3845
+  },
+  {
+   "id": "posm",
+   "label": "POSM",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 575, "h": 332, "size": 190, "text": "NO SAKE\nNO LOVE", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 847, "w": 400, "h": 21, "size": 13, "text": "POSTERS, STANDEES AND BANNERS.", "wrap": true },
+    { "t": "swatch", "x": 655, "y": 68, "w": 3668.8, "h": 832, "color": "#80ab87", "back": true },
+    { "t": "img", "x": 683, "y": 96, "w": 285.3, "h": 776, "img": "mua/posm-pm1", "strip": "posm" },
+    { "t": "img", "x": 988.3, "y": 96, "w": 285.3, "h": 776, "img": "mua/posm-pm4", "strip": "posm" },
+    { "t": "img", "x": 1293.7, "y": 96, "w": 285.3, "h": 776, "img": "mua/posm-pm36", "strip": "posm" },
+    { "t": "img", "x": 1599, "y": 96, "w": 285.3, "h": 776, "img": "mua/posm-pm37", "strip": "posm" },
+    { "t": "img", "x": 1904.3, "y": 96, "w": 346.6, "h": 494.2, "img": "mua/posm-pm27", "strip": "posm" },
+    { "t": "img", "x": 2270.9, "y": 96, "w": 345.7, "h": 494.2, "img": "mua/posm-pm22", "strip": "posm" },
+    { "t": "img", "x": 2636.7, "y": 96, "w": 356.6, "h": 494.2, "img": "mua/posm-pm21", "strip": "posm" },
+    { "t": "img", "x": 3013.3, "y": 96, "w": 348.1, "h": 494.2, "img": "mua/posm-pm26", "strip": "posm" },
+    { "t": "img", "x": 3381.4, "y": 96, "w": 352.2, "h": 494.2, "img": "mua/posm-pm31", "strip": "posm" },
+    { "t": "img", "x": 3753.6, "y": 96, "w": 542.2, "h": 776, "img": "mua/posm-pm35", "strip": "posm" },
+    { "t": "img", "x": 1904.3, "y": 610.2, "w": 890, "h": 261.8, "img": "mua/posm-pm9", "strip": "posm-wide" },
+    { "t": "img", "x": 2814.3, "y": 610.2, "w": 919.3, "h": 261.8, "img": "mua/posm-pm14", "strip": "posm-wide" }
+   ],
+   "width": 4444
+  },
+  {
+   "id": "tet",
+   "label": "TẾT",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 761, "h": 332, "size": 190, "text": "TẾT\nPACKAGING", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 826, "w": 400, "h": 42, "size": 13, "text": "GIFT BOX AND BOTTLE LABELS FOR TẾT 2027, THE YEAR OF THE GOAT.", "wrap": true },
+    { "t": "img", "x": 841, "y": 68, "w": 832, "h": 832, "img": "mua/tet-box-close-up" },
+    { "t": "img", "x": 1685, "y": 68, "w": 554.7, "h": 832, "img": "mua/tet-box-open" },
+    { "t": "img", "x": 2251.7, "y": 68, "w": 554.7, "h": 832, "img": "mua/tet-bottles" },
+    { "t": "img", "x": 2818.3, "y": 68, "w": 554.6, "h": 832, "img": "mua/tet-pre-order-poster" }
+   ],
+   "width": 3545
+  }
+ ]
+}

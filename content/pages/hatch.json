@@ -1,0 +1,131 @@
+{
+ "title": "Hatch",
+ "description": "LinkedIn carousels, stylescapes and event design for Hatch and its clients, by Bella Bui.",
+ "sections": [
+  {
+   "id": "intro",
+   "label": "",
+   "items": [
+    { "t": "title", "x": 216, "y": 130, "w": 918, "h": 328, "size": 410, "text": "HATCH", "color": "#22174d", "lh": 0.95 },
+    { "t": "text", "x": 216, "y": 801, "w": 400, "h": 63, "size": 13, "text": "HATCH IS A DIGITAL MARKETING COMPANY. I DESIGN FOR HATCH ITSELF, AND FOR THE CLIENTS IT TAKES ON.", "wrap": true },
+    {
+     "t": "facts",
+     "x": 684,
+     "y": 820,
+     "w": 420,
+     "h": 0,
+     "rows": [
+      { "label": "WHAT", "text": "LINKEDIN CAROUSELS FOR HATCH, STYLESCAPES AND EVENT DESIGN FOR ITS CLIENTS" },
+      { "label": "WHEN", "text": "APRIL 2025 TO NOW" },
+      { "label": "ROLE", "text": "GRAPHIC DESIGNER, PART-TIME" }
+     ]
+    },
+    { "t": "logos", "x": 764, "y": 834, "w": 20, "h": 30, "apps": [ "Figma" ] },
+    { "t": "img", "x": 1194, "y": 68, "w": 1381.3, "h": 832, "img": "hatch/carousel-wall" }
+   ],
+   "width": 2707.3
+  },
+  {
+   "id": "carousels",
+   "label": "CAROUSELS",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 621, "h": 332, "size": 190, "text": "STOP THE\nSCROLL", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 801, "w": 400, "h": 63, "size": 13, "text": "LINKEDIN CAROUSELS FOR HATCH’S OWN PAGE. ONE IDEA AT A TIME, SEVEN TO ELEVEN SLIDES EACH. THE LAST SLIDE IS ALWAYS RED.", "wrap": true },
+    { "t": "text", "x": 701, "y": 451, "w": 185, "h": 19, "size": 12, "text": "SEASONAL BRAND FILTERS" },
+    { "t": "img", "x": 701, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-1", "strip": "filters" },
+    { "t": "img", "x": 1010.6, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-2", "strip": "filters" },
+    { "t": "img", "x": 1320.2, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-3", "strip": "filters" },
+    { "t": "img", "x": 1629.8, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-4", "strip": "filters" },
+    { "t": "img", "x": 1939.4, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-5", "strip": "filters" },
+    { "t": "img", "x": 2249, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-6", "strip": "filters" },
+    { "t": "img", "x": 2558.6, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-7", "strip": "filters" },
+    { "t": "img", "x": 2868.2, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-8", "strip": "filters" },
+    { "t": "img", "x": 3177.8, "y": 68, "w": 297.6, "h": 372, "img": "hatch/a-slide-9", "strip": "filters" },
+    { "t": "text", "x": 701, "y": 498, "w": 227, "h": 19, "size": 12, "text": "Q3, OR HOW BUDGETS GO WRONG" },
+    { "t": "img", "x": 701, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-1", "strip": "q3" },
+    { "t": "img", "x": 1010.6, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-2", "strip": "q3" },
+    { "t": "img", "x": 1320.2, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-3", "strip": "q3" },
+    { "t": "img", "x": 1629.8, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-4", "strip": "q3" },
+    { "t": "img", "x": 1939.4, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-5", "strip": "q3" },
+    { "t": "img", "x": 2249, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-6", "strip": "q3" },
+    { "t": "img", "x": 2558.6, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-7", "strip": "q3" },
+    { "t": "img", "x": 2868.2, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-8", "strip": "q3" },
+    { "t": "img", "x": 3177.8, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-9", "strip": "q3" },
+    { "t": "img", "x": 3487.4, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-10", "strip": "q3" },
+    { "t": "img", "x": 3797, "y": 528, "w": 297.6, "h": 372, "img": "hatch/b-slide-11", "strip": "q3" }
+   ],
+   "width": 3567.4
+  },
+  {
+   "id": "openers",
+   "label": "OPENERS",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 606, "h": 332, "size": 190, "text": "TWELVE\nOPENERS", "lh": 0.95 },
+    { "t": "text", "x": 599.2, "y": 822, "w": 400, "h": 42, "size": 13, "text": "THE FIRST SLIDE HAS ONE JOB: MAKE SOMEONE SWIPE TO THE SECOND.", "wrap": true },
+    { "t": "img", "x": 1059.2, "y": 68, "w": 328, "h": 410, "img": "hatch/a-slide-1", "strip": "openers" },
+    { "t": "img", "x": 1059.2, "y": 490, "w": 328, "h": 410, "img": "hatch/opener-7", "strip": "openers" },
+    { "t": "img", "x": 1399.2, "y": 68, "w": 328, "h": 410, "img": "hatch/opener-2", "strip": "openers" },
+    { "t": "img", "x": 1399.2, "y": 490, "w": 328, "h": 410, "img": "hatch/opener-8", "strip": "openers" },
+    { "t": "img", "x": 1739.2, "y": 68, "w": 328, "h": 410, "img": "hatch/opener-3", "strip": "openers" },
+    { "t": "img", "x": 1739.2, "y": 490, "w": 328, "h": 410, "img": "hatch/opener-9", "strip": "openers" },
+    { "t": "img", "x": 2079.2, "y": 68, "w": 328, "h": 410, "img": "hatch/b-slide-1", "strip": "openers" },
+    { "t": "img", "x": 2079.2, "y": 490, "w": 328, "h": 410, "img": "hatch/opener-10", "strip": "openers" },
+    { "t": "img", "x": 2419.2, "y": 68, "w": 328, "h": 410, "img": "hatch/opener-5", "strip": "openers" },
+    { "t": "img", "x": 2419.2, "y": 490, "w": 328, "h": 410, "img": "hatch/opener-11", "strip": "openers" },
+    { "t": "img", "x": 2759.2, "y": 68, "w": 328, "h": 410, "img": "hatch/opener-6", "strip": "openers" },
+    { "t": "img", "x": 2759.2, "y": 490, "w": 328, "h": 410, "img": "hatch/opener-12", "strip": "openers" }
+   ],
+   "width": 3219.2
+  },
+  {
+   "id": "stylescapes",
+   "label": "STYLESCAPES",
+   "items": [
+    { "t": "title", "x": 0, "y": 532, "w": 664, "h": 332, "size": 190, "text": "ONE LONG\nBOARD", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 104, "w": 400, "h": 84, "size": 13, "text": "A STYLESCAPE PUTS A CLIENT’S TYPE, COLOUR, PHOTOS AND SCREENS SIDE BY SIDE, SO EVERYONE CAN AGREE ON A LOOK BEFORE THE REAL WORK STARTS.", "wrap": true },
+    { "t": "title", "x": 744, "y": 104, "w": 610, "h": 51, "size": 64, "text": "THERMO FISHER SCIENTIFIC", "lh": 0.95 },
+    { "t": "img", "x": 744, "y": 178, "w": 840, "h": 300, "img": "hatch/thermo-fisher-scientific-light-1", "strip": "thermo-light" },
+    { "t": "img", "x": 1583.4, "y": 178, "w": 840, "h": 300, "img": "hatch/thermo-fisher-scientific-light-2", "strip": "thermo-light" },
+    { "t": "img", "x": 2422.9, "y": 178, "w": 840, "h": 300, "img": "hatch/thermo-fisher-scientific-light-3", "strip": "thermo-light" },
+    { "t": "img", "x": 744, "y": 490, "w": 840, "h": 299.8, "img": "hatch/thermo-fisher-scientific-dark-1", "strip": "thermo-dark" },
+    { "t": "img", "x": 1583.4, "y": 490, "w": 840, "h": 299.8, "img": "hatch/thermo-fisher-scientific-dark-2", "strip": "thermo-dark" },
+    { "t": "img", "x": 2422.9, "y": 490, "w": 840, "h": 299.8, "img": "hatch/thermo-fisher-scientific-dark-3", "strip": "thermo-dark" },
+    { "t": "title", "x": 3362.3, "y": 104, "w": 200, "h": 51, "size": 64, "text": "SENTERA", "lh": 0.95 },
+    { "t": "img", "x": 3362.3, "y": 178, "w": 991.3, "h": 300, "img": "hatch/sentera-light-1", "strip": "sentera-light" },
+    { "t": "img", "x": 4353.1, "y": 178, "w": 991.3, "h": 300, "img": "hatch/sentera-light-2", "strip": "sentera-light" },
+    { "t": "img", "x": 5343.9, "y": 178, "w": 991.3, "h": 300, "img": "hatch/sentera-light-3", "strip": "sentera-light" },
+    { "t": "img", "x": 3362.3, "y": 490, "w": 991.3, "h": 327.4, "img": "hatch/sentera-dark-1", "strip": "sentera-dark" },
+    { "t": "img", "x": 4353.1, "y": 490, "w": 991.3, "h": 327.4, "img": "hatch/sentera-dark-2", "strip": "sentera-dark" },
+    { "t": "img", "x": 5343.9, "y": 490, "w": 991.3, "h": 327.4, "img": "hatch/sentera-dark-3", "strip": "sentera-dark" },
+    { "t": "title", "x": 6434.6, "y": 104, "w": 146, "h": 51, "size": 64, "text": "PROVE", "lh": 0.95 },
+    { "t": "img", "x": 6434.6, "y": 178, "w": 887, "h": 300, "img": "hatch/prove-light-1", "strip": "prove-light" },
+    { "t": "img", "x": 7321.1, "y": 178, "w": 887, "h": 300, "img": "hatch/prove-light-2", "strip": "prove-light" },
+    { "t": "img", "x": 8207.6, "y": 178, "w": 887, "h": 300, "img": "hatch/prove-light-3", "strip": "prove-light" },
+    { "t": "img", "x": 6434.6, "y": 490, "w": 887, "h": 260.2, "img": "hatch/prove-dark-1", "strip": "prove-dark" },
+    { "t": "img", "x": 7321.1, "y": 490, "w": 887, "h": 260.2, "img": "hatch/prove-dark-2", "strip": "prove-dark" },
+    { "t": "img", "x": 8207.6, "y": 490, "w": 887, "h": 260.2, "img": "hatch/prove-dark-3", "strip": "prove-dark" }
+   ],
+   "width": 9194.2
+  },
+  {
+   "id": "procuretex",
+   "label": "PROCURETEX",
+   "items": [
+    { "t": "title", "x": 32, "y": 104, "w": 850, "h": 332, "size": 190, "text": "PROCURETEX\n2026", "lh": 0.95 },
+    { "t": "text", "x": 922, "y": 104, "w": 360, "h": 63, "size": 13, "text": "SIGNAGE AND PRINT FOR A PROCUREMENT EVENT WITH KEELVAR, BEROE AND ZIP, FROM THE FLAGPOLE TO THE NAME BADGE.", "wrap": true },
+    { "t": "video", "x": 0, "y": 490, "w": 820, "h": 410, "img": "hatch/procuretex-poster", "vimeo": "1245110650", "hash": "7e409a45d6", "title": "ProcureTEX 2026 Highlights" },
+    { "t": "text", "x": 922, "y": 807, "w": 360, "h": 57, "size": 12, "text": "PROCURETEX 2026 HIGHLIGHTS, FILM ON KEELVAR’S VIMEO\nCLICK TO WATCH", "wrap": true },
+    { "t": "img", "x": 1342, "y": 68, "w": 312, "h": 832, "img": "hatch/flagpole" },
+    { "t": "img", "x": 1665.9, "y": 68, "w": 479.5, "h": 832, "img": "hatch/welcome-sign" },
+    { "t": "img", "x": 2157.4, "y": 68, "w": 881.1, "h": 410, "img": "hatch/registration-sign" },
+    { "t": "img", "x": 2157.4, "y": 490, "w": 298.7, "h": 410, "img": "hatch/name-badge", "line": "#c7c2ba" },
+    { "t": "img", "x": 2468.1, "y": 490, "w": 581.7, "h": 410, "img": "hatch/cue-card" },
+    { "t": "img", "x": 3061.8, "y": 68, "w": 290.2, "h": 410, "img": "hatch/agenda-card" },
+    { "t": "img", "x": 3061.8, "y": 490, "w": 290.2, "h": 410, "img": "hatch/sponsors-card" },
+    { "t": "img", "x": 3364, "y": 68, "w": 579.3, "h": 410, "img": "hatch/breakout-room-sign" },
+    { "t": "img", "x": 3364, "y": 490, "w": 579.3, "h": 410, "img": "hatch/sessions-starting-paddle" }
+   ],
+   "width": 4023.3
+  }
+ ]
+}

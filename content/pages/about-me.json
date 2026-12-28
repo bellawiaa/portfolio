@@ -1,0 +1,44 @@
+{
+ "title": "About me",
+ "description": "Bella Bui is a graphic and multimedia designer from Vietnam, working on branding, brand identity, UI/UX and photography.",
+ "sections": [
+  {
+   "id": "about",
+   "label": "",
+   "items": [
+    { "t": "title", "x": 32, "y": 84, "w": 878, "h": 120, "size": 150, "text": "I MAKE POTTERY,", "color": "#d91828" },
+    { "t": "text", "x": 32, "y": 788, "w": 400, "h": 76, "size": 12, "text": "I’M BELLA BUI, A GRAPHIC / MULTIMEDIA DESIGNER FROM VIETNAM. I MOSTLY WORK ON BRANDING, BRAND IDENTITY, UI/UX AND PHOTOGRAPHY. I’D RATHER LET THE WORK DO THE TALKING.", "wrap": true },
+    { "t": "title", "x": 520, "y": 744, "w": 788, "h": 120, "size": 150, "text": "I SNOWBOARD,", "color": "#d91828" },
+    { "t": "title", "x": 1100, "y": 84, "w": 714, "h": 120, "size": 150, "text": "I SCUBA DIVE,", "color": "#d91828" },
+    { "t": "title", "x": 1448, "y": 744, "w": 371, "h": 120, "size": 150, "text": "I VLOG,", "color": "#d91828" },
+    { "t": "title", "x": 1954, "y": 84, "w": 794, "h": 120, "size": 150, "text": "I TAKE PHOTOS,", "color": "#d91828" },
+    { "t": "title", "x": 2409, "y": 744, "w": 1311, "h": 120, "size": 150, "text": "I TRAVEL TO ODD PLACES.", "color": "#d91828" },
+    { "t": "text", "x": 2888, "y": 80, "w": 480, "h": 114, "size": 12, "text": "I WAS GOING TO WRITE SOMETHING THOUGHTFUL ABOUT MY DESIGN PHILOSOPHY, CREATIVE OBJECTIVES, ATTENTION TO DETAIL, USER-CENTERED PROCESS, AND ALL THAT LINKEDIN-CORE STUFF.\nTHEN I REMEMBERED WHAT MY PROFESSOR TOLD ME IN MY FINAL YEAR OF COLLEGE: “DON’T EXPLAIN YOUR DESIGN TOO MUCH. IF IT’S GOOD, IT SPEAKS FOR ITSELF.”", "wrap": true },
+    { "t": "text", "x": 3448, "y": 80, "w": 380, "h": 38, "size": 12, "text": "I SPEAK VIETNAMESE (NATIVE), ENGLISH (FLUENT, C2) AND CHINESE (INTERMEDIATE, HSK4).", "wrap": true },
+    { "t": "text", "x": 3448, "y": 146, "w": 380, "h": 38, "size": 12, "text": "I STUDIED DESIGN AT RMIT UNIVERSITY.\nBACHELOR OF DESIGN STUDIES, 2021 – 2025.", "wrap": true },
+    { "t": "title", "x": 4084, "y": 84, "w": 614, "h": 120, "size": 150, "text": "IF I’M FREE,", "color": "#d91828" },
+    { "t": "title", "x": 4384, "y": 744, "w": 1052, "h": 120, "size": 150, "text": "I’M PLAYING CHESS.", "color": "#d91828" },
+    { "t": "text", "x": 4798, "y": 80, "w": 480, "h": 76, "size": 12, "text": "IT TAUGHT ME TO THINK A FEW MOVES AHEAD, AND TO LET GO OF THE ONES THAT WENT WRONG. WHEN I BLUNDER, I DON’T DWELL ON IT. I LOOK AT WHAT’S IN FRONT OF ME AND PLAY THE NEXT MOVE.", "wrap": true },
+    { "t": "text", "x": 5616, "y": 80, "w": 300, "h": 38, "size": 12, "text": "THEN I WENT TO WORK. I STARTED SMALL.", "wrap": true },
+    { "t": "title", "x": 5616, "y": 797, "w": 361, "h": 35, "size": 44, "text": "DUONG VU RICE EXPORT" },
+    { "t": "text", "x": 5616, "y": 846, "w": 219, "h": 19, "size": 12, "text": "FREELANCE GRAPHIC DESIGNER" },
+    { "t": "title", "x": 6036, "y": 84, "w": 704, "h": 53, "size": 66, "text": "HOA THANH LANGUAGE CENTER" },
+    { "t": "text", "x": 6036, "y": 151, "w": 379, "h": 19, "size": 12, "text": "PART-TIME GRAPHIC DESIGNER, 01.2024 – 07.2024" },
+    { "t": "title", "x": 6097, "y": 752, "w": 517, "h": 80, "size": 100, "text": "ALCHEMY ASIA" },
+    { "t": "text", "x": 6097, "y": 846, "w": 437, "h": 19, "size": 12, "text": "FULL-TIME GRAPHIC DESIGNER INTERN, 03.2025 – 12.2025" },
+    { "t": "title", "x": 6860, "y": 84, "w": 664, "h": 144, "size": 180, "text": "HATCH LLC" },
+    { "t": "text", "x": 6860, "y": 242, "w": 345, "h": 19, "size": 12, "text": "PART-TIME GRAPHIC DESIGNER, 04.2025 – NOW" },
+    { "t": "title", "x": 6734, "y": 568, "w": 2008, "h": 264, "size": 330, "text": "MÙA CRAFT SAKE" },
+    { "t": "text", "x": 6734, "y": 846, "w": 362, "h": 19, "size": 12, "text": "FULL-TIME GRAPHIC DESIGNER, JUNE 2026 – NOW" },
+    { "t": "text", "x": 7664, "y": 80, "w": 93, "h": 19, "size": 12, "text": "I WORK WITH" },
+    { "t": "logos", "x": 7664, "y": 114, "w": 202.3, "h": 35.1, "apps": [ "Photoshop", "Illustrator", "After Effects", "InDesign", "Figma" ] },
+    { "t": "text", "x": 7984, "y": 80, "w": 460, "h": 38, "size": 12, "text": "I’M ALSO GOOD AT PROJECT PLANNING, DATA VISUALIZATION, VISUAL STORYTELLING AND EFFECTIVE COMMUNICATION.", "wrap": true }
+   ],
+   "width": 8862,
+   "photo": {
+    "note": "CLICK THE PHOTO TO SEE THE REAL SKY.",
+    "words": "AND I DESIGN."
+   }
+  }
+ ]
+}

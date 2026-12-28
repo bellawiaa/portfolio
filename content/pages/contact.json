@@ -1,0 +1,14 @@
+{
+  "title": "Contact",
+  "description": "Write to Bella Bui about a project or a question.",
+  "big": "NOW IT’S YOUR MOVE.",
+  "hello": "DEAR BELLA,",
+  "fields": [
+    { "id": "name", "label": "MY NAME IS", "hint": "YOUR NAME", "autocomplete": "name" },
+    { "id": "project", "label": "I’M WORKING ON", "hint": "YOUR PROJECT" },
+    { "id": "help", "label": "I NEED HELP WITH", "hint": "DESIGN, MOTION, PHOTOS" },
+    { "id": "date", "label": "IDEALLY BY", "hint": "A DATE" },
+    { "id": "email", "label": "WRITE BACK TO ME AT", "hint": "YOUR EMAIL", "type": "email", "autocomplete": "email" }
+  ],
+  "send": "SEND IT"
+}

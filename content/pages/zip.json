@@ -1,0 +1,96 @@
+{
+ "title": "Zip",
+ "description": "Website drafts, product visuals, drawings and guides for Zip, by Bella Bui.",
+ "sections": [
+  {
+   "id": "intro",
+   "label": "",
+   "items": [
+    { "t": "title", "x": 216, "y": 130, "w": 447, "h": 328, "size": 410, "text": "ZIP", "color": "#2e14c9", "lh": 0.95 },
+    { "t": "text", "x": 216, "y": 801, "w": 400, "h": 63, "size": 13, "text": "ZIP HELPS COMPANIES BUY THINGS WITHOUT THE PAPERWORK MAZE. I WORKED WITH ITS TEAM AS A FREELANCER.", "wrap": true },
+    {
+     "t": "facts",
+     "x": 684,
+     "y": 820,
+     "w": 420,
+     "h": 0,
+     "rows": [
+      { "label": "WHAT", "text": "WEBSITE, PRODUCT VISUALS, ILLUSTRATION AND GUIDES" },
+      { "label": "WHEN", "text": "2024" },
+      { "label": "WITH", "text": "ZIP’S TEAM. I WAS A FREELANCER, SO THIS IS SHARED WORK" }
+     ]
+    },
+    { "t": "logos", "x": 764, "y": 834, "w": 96.4, "h": 30, "apps": [ "Figma", "Illustrator", "Photoshop" ] }
+   ],
+   "width": 1184
+  },
+  {
+   "id": "homepage",
+   "label": "HOMEPAGE",
+   "items": [
+    { "t": "img", "x": 0, "y": 68, "w": 1145.2, "h": 610.5, "img": "zip/laptop-old-portfolio" },
+    { "t": "img", "x": 39.2, "y": 608.8, "w": 568.9, "h": 291.2, "img": "zip/invoice-old-portfolio" },
+    { "t": "img", "x": 392.8, "y": 570.9, "w": 268, "h": 135.8, "img": "zip/po-match-old-portfolio" }
+   ],
+   "width": 1277.2
+  },
+  {
+   "id": "drafts",
+   "label": "DRAFTS",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 511, "h": 332, "size": 190, "text": "THREE\nDRAFTS", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 780, "w": 400, "h": 84, "size": 13, "text": "GREY BOXES FIRST, TO SETTLE THE ORDER. THEN A FIRST DIRECTION. THEN A SECOND ONE, WITH A NEW HEADLINE AND A REWORKED WORKFLOW DIAGRAM.", "wrap": true },
+    { "t": "img", "x": 591, "y": 68, "w": 1381.9, "h": 832, "img": "zip/drafts" },
+    { "t": "title", "x": 2016.9, "y": 707, "w": 499, "h": 157, "size": 90, "text": "FURTHER DOWN\nTHE PAGE", "lh": 0.95 },
+    { "t": "text", "x": 2016.9, "y": 520, "w": 400, "h": 42, "size": 13, "text": "INVOICES, PAYMENTS AND VENDOR CARDS EACH GET THEIR OWN SECTION ON THE HOMEPAGE.", "wrap": true },
+    { "t": "img", "x": 1984.9, "y": 68, "w": 474.6, "h": 410, "img": "zip/laptop-2-old-portfolio" }
+   ],
+   "width": 2611.5
+  },
+  {
+   "id": "product",
+   "label": "PRODUCT",
+   "items": [
+    { "t": "title", "x": 0, "y": 532, "w": 868, "h": 332, "size": 190, "text": "ONE SCREEN,\nONE JOB", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 104, "w": 400, "h": 84, "size": 13, "text": "PRODUCT VISUALS FOR INVOICES, INTAKE CHECKS, VENDORS AND AI AGENTS. BUSY SCREENS, CUT DOWN TO THE ONE THING EACH OF THEM DOES.", "wrap": true },
+    { "t": "img", "x": 948, "y": 68, "w": 1284.1, "h": 832, "img": "zip/ui" }
+   ],
+   "width": 2364.1
+  },
+  {
+   "id": "drawings",
+   "label": "DRAWINGS",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 731, "h": 332, "size": 190, "text": "TWELVE\nDRAWINGS", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 822, "w": 400, "h": 42, "size": 13, "text": "ABSTRACT DRAWINGS OF HOW WORK FLOWS THROUGH A COMPANY, MADE FOR ZIP’S RESOURCE CENTER.", "wrap": true },
+    { "t": "img", "x": 811, "y": 68, "w": 616.1, "h": 410, "img": "zip/illustration-1", "strip": "drawings" },
+    { "t": "img", "x": 811, "y": 490, "w": 616.1, "h": 410, "img": "zip/illustration-7", "strip": "drawings" },
+    { "t": "img", "x": 1427.1, "y": 68, "w": 616.1, "h": 410, "img": "zip/illustration-2", "strip": "drawings" },
+    { "t": "img", "x": 1427.1, "y": 490, "w": 616.1, "h": 410, "img": "zip/illustration-8", "strip": "drawings" },
+    { "t": "img", "x": 2043.1, "y": 68, "w": 616.1, "h": 410, "img": "zip/illustration-3", "strip": "drawings" },
+    { "t": "img", "x": 2043.1, "y": 490, "w": 616.1, "h": 410, "img": "zip/illustration-9", "strip": "drawings" },
+    { "t": "img", "x": 2659.2, "y": 68, "w": 616.1, "h": 410, "img": "zip/illustration-4", "strip": "drawings" },
+    { "t": "img", "x": 2659.2, "y": 490, "w": 616.1, "h": 410, "img": "zip/illustration-10", "strip": "drawings" },
+    { "t": "img", "x": 3275.3, "y": 68, "w": 616.1, "h": 410, "img": "zip/illustration-5", "strip": "drawings" },
+    { "t": "img", "x": 3275.3, "y": 490, "w": 616.1, "h": 410, "img": "zip/illustration-11", "strip": "drawings" },
+    { "t": "img", "x": 3891.3, "y": 68, "w": 616.1, "h": 410, "img": "zip/illustration-6", "strip": "drawings" },
+    { "t": "img", "x": 3891.3, "y": 490, "w": 616.1, "h": 410, "img": "zip/illustration-12", "strip": "drawings" }
+   ],
+   "width": 4639.4
+  },
+  {
+   "id": "guides",
+   "label": "GUIDES",
+   "items": [
+    { "t": "title", "x": 0, "y": 532, "w": 758, "h": 332, "size": 190, "text": "A GUIDE TO\nTHE GUIDES", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 104, "w": 400, "h": 63, "size": 13, "text": "COVERS, WHITEPAPERS AND CHECKLISTS. THE INNER PAGES SHARE A SIX-COLUMN GRID, SO THE NEXT GUIDE DOESN’T START FROM A BLANK PAGE.", "wrap": true },
+    { "t": "img", "x": 838, "y": 68, "w": 1381.9, "h": 832, "img": "zip/pages" },
+    { "t": "img", "x": 2231.8, "y": 68, "w": 1381.9, "h": 832, "img": "zip/covers" },
+    { "t": "img", "x": 3625.7, "y": 68, "w": 328, "h": 410, "img": "zip/webinar-template-1" },
+    { "t": "img", "x": 3953.7, "y": 490, "w": 328, "h": 410, "img": "zip/webinar-template-2" },
+    { "t": "img", "x": 4281.7, "y": 68, "w": 328, "h": 410, "img": "zip/webinar-template-3" }
+   ],
+   "width": 4689.7
+  }
+ ]
+}

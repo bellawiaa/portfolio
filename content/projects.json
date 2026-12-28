@@ -1,0 +1,42 @@
+[
+ {
+  "slug": "mua",
+  "name": "MÙA",
+  "year": "2026 – NOW",
+  "colour": "#f8a756",
+  "coverOnTop": true,
+  "cover": "covers/mua",
+  "coverY": -41.8,
+  "coverH": 793.5
+ },
+ {
+  "slug": "hatch",
+  "name": "HATCH",
+  "year": "2025 – NOW",
+  "colour": "#c8c2e2",
+  "coverOnTop": false,
+  "cover": "covers/hatch",
+  "coverY": -191.8,
+  "coverH": 793.5
+ },
+ {
+  "slug": "tay-huyen",
+  "name": "TAY HUYỀN",
+  "year": "2024",
+  "colour": "#ebec06",
+  "coverOnTop": true,
+  "cover": "tay-huyen/me-bjo-c-illustration-from-the-book",
+  "coverY": -41.8,
+  "coverH": 793.5
+ },
+ {
+  "slug": "zip",
+  "name": "ZIP",
+  "year": "2024",
+  "colour": "#b4d81f",
+  "coverOnTop": false,
+  "cover": "covers/zip",
+  "coverY": -88,
+  "coverH": 586
+ }
+]

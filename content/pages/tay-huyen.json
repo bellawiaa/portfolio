@@ -1,0 +1,324 @@
+{
+ "title": "Tay Huyền",
+ "description": "A book about Tay culture for young Vietnamese, with its identity, motion graphic and rollout, by Bella Bui and Phuong Huynh.",
+ "sections": [
+  {
+   "id": "intro",
+   "label": "",
+   "items": [
+    { "t": "title", "x": 216, "y": 203, "w": 1190, "h": 255, "size": 318.5, "text": "TAY HUYỀN", "color": "#eb008b", "lh": 0.95 },
+    { "t": "text", "x": 216, "y": 801, "w": 400, "h": 63, "size": 13, "text": "A BOOK ABOUT TAY CULTURE, FOR YOUNG VIETNAMESE WHO GREW UP AS CLOSE TO IT, AND AS FAR FROM IT, AS WE DID.", "wrap": true },
+    {
+     "t": "facts",
+     "x": 684,
+     "y": 820,
+     "w": 420,
+     "h": 0,
+     "rows": [
+      { "label": "WHAT", "text": "BOOK, IDENTITY, MOTION GRAPHIC AND ROLLOUT" },
+      { "label": "WHEN", "text": "2024, GRADUATION PROJECT AT RMIT VIETNAM" },
+      { "label": "WITH", "text": "PHUONG HUYNH" }
+     ]
+    },
+    { "t": "logos", "x": 764, "y": 834, "w": 145.4, "h": 30, "apps": [ "InDesign", "Illustrator", "Photoshop", "After Effects" ] },
+    { "t": "img", "x": 1509, "y": 68, "w": 858.8, "h": 832, "img": "tay-huyen/me-bjo-c-illustration-from-the-book" }
+   ],
+   "width": 2379.8
+  },
+  {
+   "id": "the-book",
+   "label": "THE BOOK",
+   "items": [
+    { "t": "img", "x": 0, "y": 68, "w": 1176.8, "h": 832, "img": "tay-huyen/offerings" },
+    { "t": "img", "x": 1188.8, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/dantinh" },
+    { "t": "img", "x": 1188.8, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/pop" },
+    { "t": "img", "x": 1779.8, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/terrace" },
+    { "t": "img", "x": 1779.8, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/thaytao" },
+    { "t": "img", "x": 2370.9, "y": 68, "w": 1176.8, "h": 832, "img": "tay-huyen/bjooc" },
+    { "t": "img", "x": 3559.6, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/quacon" },
+    { "t": "img", "x": 3559.6, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/regions" },
+    { "t": "img", "x": 4150.7, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/four" },
+    { "t": "img", "x": 4150.7, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/brocade" },
+    { "t": "img", "x": 4741.2, "y": 68, "w": 1109, "h": 832, "img": "tay-huyen/jacket" },
+    { "t": "img", "x": 5862.2, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/wedding" },
+    { "t": "img", "x": 5862.2, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/longtong" },
+    { "t": "img", "x": 6453.2, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/house2" },
+    { "t": "img", "x": 6453.2, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/chicken" },
+    { "t": "img", "x": 7044.2, "y": 68, "w": 588.5, "h": 832, "img": "tay-huyen/portrait" },
+    { "t": "img", "x": 7644.7, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/weaving" },
+    { "t": "img", "x": 7644.7, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/colours" },
+    { "t": "img", "x": 8235.7, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/dress" },
+    { "t": "img", "x": 8235.7, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/slip" },
+    { "t": "img", "x": 8826.7, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/house" },
+    { "t": "img", "x": 8826.7, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/ban" }
+   ],
+   "width": 9538.2
+  },
+  {
+   "id": "pattern",
+   "label": "PATTERN",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 675, "h": 332, "size": 190, "text": "BUILT LIKE\nBROCADE", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 759, "w": 400, "h": 105, "size": 13, "text": "TAY BROCADE IS MADE OF SMALL GEOMETRIC UNITS, SO THE IDENTITY IS TOO. A FEW MODULAR MOTIFS, SIX FLAT COLOURS, CAMPAIGN SLAB FOR HEADLINES AND EB GARAMOND FOR NOTES.", "wrap": true },
+    { "t": "text", "x": 4268.9, "y": 780, "w": 300, "h": 84, "size": 13, "text": "THE COVER IS WOVEN TOO. WE TESTED IT WITH REAL RIBBON FIRST, THEN CARRIED THE SAME GRID OVER TO THE PRINTED JACKET.", "wrap": true },
+    { "t": "img", "x": 755, "y": 68, "w": 418.9, "h": 410, "img": "tay-huyen/mot-1" },
+    { "t": "wordmark", "x": 806.3, "y": 620, "w": 316.3, "h": 150 },
+    { "t": "swatch", "x": 1173.9, "y": 68, "w": 205, "h": 205, "color": "#eb008b" },
+    { "t": "swatch", "x": 1173.9, "y": 273, "w": 205, "h": 205, "color": "#120a07" },
+    { "t": "img", "x": 1173.9, "y": 490, "w": 576.6, "h": 410, "img": "tay-huyen/chk-1" },
+    { "t": "swatch", "x": 1378.9, "y": 68, "w": 205, "h": 205, "color": "#1aae4b" },
+    { "t": "swatch", "x": 1378.9, "y": 273, "w": 205, "h": 205, "color": "#ffffff", "line": "#111111" },
+    { "t": "swatch", "x": 1583.9, "y": 68, "w": 205, "h": 205, "color": "#2a3b96" },
+    { "t": "swatch", "x": 1583.9, "y": 273, "w": 205, "h": 205, "color": "#ebec06" },
+    { "t": "img", "x": 1788.9, "y": 490, "w": 668, "h": 205, "img": "tay-huyen/whl-1" },
+    { "t": "img", "x": 2468.9, "y": 68, "w": 1177, "h": 832, "img": "tay-huyen/red" },
+    { "t": "img", "x": 3657.9, "y": 68, "w": 579, "h": 410, "img": "tay-huyen/motif" },
+    { "t": "img", "x": 3657.9, "y": 490, "w": 579, "h": 410, "img": "tay-huyen/cloth" },
+    { "t": "img", "x": 4608.9, "y": 68, "w": 1239, "h": 832, "img": "tay-huyen/jacketflat" }
+   ],
+   "width": 5979.9
+  },
+  {
+   "id": "motion",
+   "label": "MOTION",
+   "items": [
+    { "t": "title", "x": 0, "y": 532, "w": 821, "h": 332, "size": 190, "text": "THE MOTION\nGRAPHIC", "lh": 0.95 },
+    { "t": "img", "x": 881, "y": 68, "w": 1521.4, "h": 832, "img": "tay-huyen/m2" },
+    { "t": "img", "x": 2414.3, "y": 68, "w": 752.1, "h": 410, "img": "tay-huyen/m1" },
+    { "t": "img", "x": 2414.3, "y": 490, "w": 752.1, "h": 410, "img": "tay-huyen/m4" },
+    { "t": "img", "x": 3178.4, "y": 68, "w": 755, "h": 410, "img": "tay-huyen/m3" },
+    { "t": "img", "x": 3178.4, "y": 490, "w": 972, "h": 410, "img": "tay-huyen/kf" },
+    { "t": "text", "x": 3945.4, "y": 451, "w": 202, "h": 19, "size": 12, "text": "KEYFRAMES, FIRST VERSION" }
+   ],
+   "width": 4282.4
+  },
+  {
+   "id": "out-of-the-book",
+   "label": "OUT OF THE BOOK",
+   "items": [
+    { "t": "title", "x": 0, "y": 104, "w": 644, "h": 332, "size": 190, "text": "OUT OF\nTHE BOOK", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 780, "w": 400, "h": 84, "size": 13, "text": "THE CULTURE SHOULDN’T STAY ON A SHELF, SO IT MOVES INTO MALLS, SCREENS AND POCKETS. CUT-OUT COUPONS SEND READERS TO BUY BROCADE OR VISIT A TAY VILLAGE.", "wrap": true },
+    { "t": "img", "x": 704, "y": 490, "w": 614.5, "h": 410, "img": "tay-huyen/r520" },
+    { "t": "text", "x": 726.2, "y": 451, "w": 337, "h": 19, "size": 12, "text": "PLACEMENTS AND COUPONS ARE CONCEPT WORK." },
+    { "t": "img", "x": 1330.5, "y": 490, "w": 268.9, "h": 410, "img": "tay-huyen/r530" },
+    { "t": "img", "x": 1611.4, "y": 490, "w": 268.9, "h": 410, "img": "tay-huyen/r536" },
+    { "t": "img", "x": 1892.2, "y": 68, "w": 1113.5, "h": 832, "img": "tay-huyen/coupon" },
+    { "t": "img", "x": 3017.7, "y": 68, "w": 588.5, "h": 832, "img": "tay-huyen/a2" },
+    { "t": "img", "x": 3618.2, "y": 68, "w": 832, "h": 832, "img": "tay-huyen/ribbon" },
+    { "t": "img", "x": 4482.2, "y": 68, "w": 628, "h": 366, "img": "tay-huyen/box" },
+    { "t": "text", "x": 4482.2, "y": 451, "w": 513, "h": 19, "size": 12, "text": "FIRST ROLLOUT IDEAS: A COOKING BOX, A STAMP AND A POCKET ZINE" },
+    { "t": "img", "x": 4482.2, "y": 490, "w": 410, "h": 410, "img": "tay-huyen/stamp" },
+    { "t": "img", "x": 4912.2, "y": 490, "w": 337, "h": 410, "img": "tay-huyen/zine" }
+   ],
+   "width": 5381.2
+  },
+  {
+   "id": "six-steps",
+   "label": "SIX STEPS",
+   "items": [
+    { "t": "title", "x": 0, "y": 532, "w": 416, "h": 332, "size": 190, "text": "SIX\nSTEPS", "lh": 0.95 },
+    { "t": "text", "x": 0, "y": 104, "w": 400, "h": 84, "size": 13, "text": "THAT WAS THE WORK. THIS IS HOW IT GOT THERE.\nOPEN A STEP TO SEE WHAT WE TRIED, WHAT BROKE AND WHAT CHANGED.", "wrap": true }
+   ],
+   "width": 492,
+   "steps": [
+    {
+     "colour": "#eb008b",
+     "numberColour": "#fbf8f4",
+     "top": true,
+     "title": "KILL THE WEBSITE",
+     "lead": "FOUR FORMATS IN THREE WEEKS, UNTIL THE IDEA HAD SOME WEIGHT.",
+     "width": 1969,
+     "notes": [
+      {
+       "title": "TRIED",
+       "text": "A WEBSITE FOR ENDANGERED ETHNIC LANGUAGES. THEN AN EXHIBITION. THEN A BOOK WITH AUGMENTED REALITY ON TOP."
+      },
+      {
+       "title": "BROKE",
+       "text": "WE AREN’T LINGUISTS, SPATIAL DESIGN WASN’T OUR SKILL, AND THE AR FAILED IN ITS FIRST DEMO."
+      },
+      {
+       "title": "CHANGED",
+       "text": "ONE CULTURE, TAY. ONE OBJECT YOU CAN HOLD: A PRINTED BOOK."
+      }
+     ],
+     "figures": [
+      { "img": "tay-huyen/step-j1-ar1", "caption": "AR TEST, WEEK 3", "x": 332, "y": 460, "w": 496.2 },
+      { "img": "tay-huyen/step-j1-ar2", "caption": "AR TEST, STILT HOUSE (NHÀ SÀN)", "x": 840.2, "y": 460, "w": 496.2 },
+      { "img": "tay-huyen/step-j1-ar3", "caption": "AR ON A PHONE", "x": 1308, "y": 0, "w": 224.7 },
+      { "img": "tay-huyen/step-mind", "caption": "FIRST MIND MAP, WEEK 1", "x": 1348.5, "y": 460, "w": 541 }
+     ]
+    },
+    {
+     "colour": "#ebec06",
+     "numberColour": "#111111",
+     "top": false,
+     "title": "WRONG LOOK, RIGHT CLUES",
+     "lead": "EARLY LOGOS, COLOUR FILM, AND SPREADS WITH NO GRID.",
+     "width": 3045,
+     "notes": [
+      {
+       "title": "TRIED",
+       "text": "WORDMARKS WITH STILT-HOUSE ROOFS, RED AND BLUE FILM THAT HIDES TEXT, PHOTO-HEAVY SPREADS."
+      },
+      {
+       "title": "BROKE",
+       "text": "PRINTED INK DIDN’T REACT TO THE FILM THE WAY IT DID ON SCREEN. AND WITHOUT A GRID, NOTHING HELD TOGETHER."
+      },
+      {
+       "title": "CHANGED",
+       "text": "WE KEPT THE PART THAT WORKED: TEXT AND IMAGES THAT FOLLOW THE SHAPES OF THE PATTERN."
+      }
+     ],
+     "figures": [
+      { "img": "tay-huyen/step-j2-logos", "caption": "FIRST WORDMARKS", "x": 332, "y": 460, "w": 652.9 },
+      { "img": "tay-huyen/step-j2-overlay", "caption": "COLOUR FILM TEST", "x": 996.9, "y": 460, "w": 506.7 },
+      { "img": "tay-huyen/step-j2-stilt", "caption": "STILT HOUSE PAGE", "x": 1308, "y": 0, "w": 263.7 },
+      { "img": "tay-huyen/step-j2-s1", "caption": "FIRST SPREADS, NO GRID", "x": 1515.5, "y": 460, "w": 526.4 },
+      { "img": "tay-huyen/step-j2-s2", "caption": "PATTERN STARTS TO CUT INTO THE PHOTO", "x": 1583.7, "y": 0, "w": 526.8 },
+      { "img": "tay-huyen/step-dantinh", "caption": "LOUDER TYPE TEST", "x": 2053.9, "y": 460, "w": 527 },
+      { "img": "tay-huyen/step-house", "caption": "STILT HOUSE AS A PATTERN", "x": 2122.5, "y": 0, "w": 648 },
+      { "img": "tay-huyen/step-pattern", "caption": "PATTERN SKETCH", "x": 2592.9, "y": 460, "w": 372 }
+     ]
+    },
+    {
+     "colour": "#1aae4b",
+     "numberColour": "#fbf8f4",
+     "top": true,
+     "title": "WEAVE A SYSTEM",
+     "lead": "BROCADE GEOMETRY BECAME A KIT OF MOTIFS, COLOURS AND TYPE.",
+     "width": 3101,
+     "notes": [
+      {
+       "title": "TRIED",
+       "text": "MODULAR MOTIFS, CAMPAIGN SLAB HEADLINES, A GREEN, NAVY AND ORANGE PALETTE. THEN TEST PRINTS FROM 150 TO 250 GSM."
+      },
+      {
+       "title": "BROKE",
+       "text": "ON THE PAPER WE LIKED BEST, AROUND 180 GSM, BIG BLOCKS OF SOLID COLOUR PRINTED NOISY."
+      },
+      {
+       "title": "CHANGED",
+       "text": "WE STARTED JUDGING SPREADS ON PAPER, NOT ON SCREEN, AND WEIGHED EVERY FLAT COLOUR AGAINST THE STOCK."
+      }
+     ],
+     "figures": [
+      { "img": "tay-huyen/step-j3-brand", "caption": "IDENTITY, FIRST VERSION", "x": 332, "y": 460, "w": 661 },
+      { "img": "tay-huyen/step-j3-ne", "caption": "SPREAD, FIRST SYSTEM", "x": 1005, "y": 460, "w": 528.6 },
+      { "img": "tay-huyen/step-j3-print", "caption": "PAPER AND COLOUR TESTS", "x": 1308, "y": 0, "w": 396.6 },
+      { "img": "tay-huyen/step-j3-ban", "caption": "MOTIF AS A FRAME", "x": 1545.7, "y": 460, "w": 522.3 },
+      { "img": "tay-huyen/step-j3-house", "caption": "3D MODEL FOR A MISSING REFERENCE", "x": 1716.6, "y": 0, "w": 537.5 },
+      { "img": "tay-huyen/step-notes1", "caption": "WEAVING NOTES", "x": 2079.9, "y": 460, "w": 344 },
+      { "img": "tay-huyen/step-3d", "caption": "3D ĐÀN TÍNH", "x": 2266.1, "y": 0, "w": 169 },
+      { "img": "tay-huyen/step-notes2", "caption": "IDEAS FOR THE MOTION GRAPHIC", "x": 2435.9, "y": 460, "w": 585 }
+     ]
+    },
+    {
+     "colour": "#2a3b96",
+     "numberColour": "#fbf8f4",
+     "top": false,
+     "title": "TAKE THE HIT",
+     "lead": "THE INTERIM PANEL SAID IT LOOKED LIKE A BROCHURE.",
+     "width": 2988,
+     "notes": [
+      {
+       "title": "TRIED",
+       "text": "PRESENTING THE SYSTEM AT INTERIM: GEOMETRIC, MINIMAL AND ALL ABOUT WEAVING."
+      },
+      {
+       "title": "BROKE",
+       "text": "THE PANEL FOUND IT GENERIC AND FLAT. WEAVING IS OVERUSED, THEY SAID. WHERE ARE THE FOOD, THE LANDSCAPE, THE PEOPLE?"
+      },
+      {
+       "title": "CHANGED",
+       "text": "WE OPENED THE BOOK UP TO MUSIC, FOOD, BELIEFS AND POP CULTURE, AND SWAPPED THE PALETTE FOR HOT PINK, YELLOW, BLUE AND GREEN."
+      }
+     ],
+     "figures": [
+      { "img": "tay-huyen/step-j4-cui", "caption": "BEFORE, INTERIM VERSION", "x": 332, "y": 460, "w": 527.9 },
+      { "img": "tay-huyen/step-j4-peng", "caption": "BEFORE, INTERIM VERSION", "x": 871.9, "y": 460, "w": 528.6 },
+      { "img": "tay-huyen/step-j4-a1", "caption": "AFTER, WEEK 8 DRAFTS", "x": 1308, "y": 0, "w": 526 },
+      { "img": "tay-huyen/step-before", "caption": "BEFORE, INTERIM SPREADS", "x": 1412.5, "y": 460, "w": 661 },
+      { "img": "tay-huyen/step-j4-a2", "caption": "AFTER, WEEK 8 DRAFTS", "x": 1846, "y": 0, "w": 525.3 },
+      { "img": "tay-huyen/step-j4-a3", "caption": "AFTER, WEEK 8 DRAFTS", "x": 2085.5, "y": 460, "w": 525.3 },
+      { "img": "tay-huyen/step-a4", "caption": "AFTER, WEEK 8 DRAFTS", "x": 2383.3, "y": 0, "w": 525 }
+     ]
+    },
+    {
+     "colour": "#e8d8cc",
+     "numberColour": "#111111",
+     "top": true,
+     "title": "RULES, THEN PLAY",
+     "lead": "ONE SPREAD, FIVE VERSIONS.",
+     "width": 3352,
+     "notes": [
+      {
+       "title": "TRIED",
+       "text": "REBUILDING THE SAME SPREAD AGAIN AND AGAIN TO FIND WHAT SHOULD STAY FIXED."
+      },
+      {
+       "title": "BROKE",
+       "text": "A FLEXIBLE GRID WITH NO RULES LET EVERY PAGE DO ITS OWN THING."
+      },
+      {
+       "title": "CHANGED",
+       "text": "SET ZONES FOR TITLE, TEXT AND IMAGE. ONE LARGER TEXT SIZE, SHORTER PARAGRAPHS, MORE EMPTY SPACE."
+      }
+     ],
+     "figures": [
+      { "img": "tay-huyen/step-j5-1", "caption": "VERSION 1", "x": 332, "y": 460, "w": 528.2 },
+      { "img": "tay-huyen/step-j5-2", "caption": "VERSION 2", "x": 872.2, "y": 460, "w": 524.5 },
+      { "img": "tay-huyen/step-j5-3", "caption": "VERSION 3", "x": 1308, "y": 0, "w": 523.4 },
+      { "img": "tay-huyen/step-j5-4", "caption": "VERSION 4", "x": 1408.8, "y": 460, "w": 523.8 },
+      { "img": "tay-huyen/step-j5-final", "caption": "FINAL VERSION", "x": 1843.4, "y": 0, "w": 526 },
+      { "img": "tay-huyen/step-j5-all", "caption": "ALL SPREADS SIDE BY SIDE", "x": 1944.5, "y": 460, "w": 799.8 },
+      { "img": "tay-huyen/step-grid", "caption": "LOOKING FOR THE GRID", "x": 2381.4, "y": 0, "w": 372 },
+      { "img": "tay-huyen/step-lay", "caption": "LAYOUTS BEFORE FEEDBACK", "x": 2765.4, "y": 0, "w": 507 }
+     ]
+    },
+    {
+     "colour": "#eb008b",
+     "numberColour": "#fbf8f4",
+     "top": false,
+     "title": "MAKE IT BY HAND",
+     "lead": "RIBBON ON A TABLE, FOUR DUMMIES, ONE COVER.",
+     "width": 2899,
+     "notes": [
+      {
+       "title": "TRIED",
+       "text": "WEAVING A COVER OUT OF RIBBON, WITH ADVICE FROM A FASHION LECTURER WHO KNOWS TAY TEXTILES. PRINTING AND BINDING FOUR DUMMIES."
+      },
+      {
+       "title": "BROKE",
+       "text": "THE TEXT WAS STILL TOO LONG, AND THE BOOK WAS ONLY SOMETHING TO LOOK AT."
+      },
+      {
+       "title": "CHANGED",
+       "text": "THE RIBBON GRID CARRIED OVER TO THE PRINTED COVER, AND COUPONS GAVE READERS A REASON TO GO AND MEET THE CULTURE."
+      }
+     ],
+     "figures": [
+      { "img": "tay-huyen/step-j6-rib", "caption": "RIBBON AS THREAD", "x": 332, "y": 460, "w": 495.5 },
+      { "img": "tay-huyen/step-j6-weave", "caption": "WOVEN SAMPLE", "x": 839.5, "y": 460, "w": 281.6 },
+      { "img": "tay-huyen/step-j6-dummy", "caption": "DUMMY 3 WITH THE WOVEN COVER", "x": 1133.1, "y": 460, "w": 279 },
+      { "img": "tay-huyen/step-j6-d1", "caption": "DUMMY 2, COVER", "x": 1308, "y": 0, "w": 495.9 },
+      { "img": "tay-huyen/step-j6-d2", "caption": "DUMMY 2, INSIDE", "x": 1424.1, "y": 460, "w": 495.9 },
+      { "img": "tay-huyen/step-j6-d4", "caption": "DUMMY 4, IN COLOUR", "x": 1815.9, "y": 0, "w": 495.5 },
+      { "img": "tay-huyen/step-du1", "caption": "DUMMY 1, COVER", "x": 1932, "y": 460, "w": 279 },
+      { "img": "tay-huyen/step-du2", "caption": "DUMMY 1, INSIDE", "x": 2223, "y": 460, "w": 279 },
+      { "img": "tay-huyen/step-d5", "caption": "DUMMY 4, INSIDE", "x": 2323.4, "y": 0, "w": 496 },
+      { "img": "tay-huyen/step-weave2", "caption": "WEAVE POSTER TEST", "x": 2514, "y": 460, "w": 263 }
+     ]
+    }
+   ],
+   "quote": {
+    "lines": [
+     "“I’VE REACHED A POINT WHERE I",
+     "WAS TRULY BOLD AND CRAZY IN MY DESIGN APPROACH.”"
+    ],
+    "source": "FROM MY PROCESS BOOK, FINAL WEEK",
+    "color": "#eb008b"
+   }
+  }
+ ]
+}

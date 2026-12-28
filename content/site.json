@@ -1,0 +1,22 @@
+{
+  "name": "Bella Bui",
+  "url": "",
+  "base": "/",
+  "description": "Bella Bui is a graphic and multimedia designer from Vietnam. Branding, brand identity, UI/UX and photography.",
+  "email": "phuonganh0379@gmail.com",
+  "topLeft": "PORTFOLIO 2027",
+  "topRight": "BASED IN HCMC",
+  "social": [
+    { "name": "INSTAGRAM", "url": "https://www.instagram.com/bellawiaa/" },
+    { "name": "BEHANCE", "url": "https://www.behance.net/bellabui22" },
+    { "name": "YOUTUBE", "url": "https://www.youtube.com/@bellaonlife" },
+    { "name": "LINKEDIN", "url": "https://www.linkedin.com/in/bella-bui-5b3a2119a/" }
+  ],
+  "nav": [
+    { "name": "WORK", "slug": "work" },
+    { "name": "ABOUT ME", "slug": "about-me" },
+    { "name": "THE VAULT", "slug": "the-vault" },
+    { "name": "CONTACT", "slug": "contact" }
+  ],
+  "landingProjects": ["hatch", "tay-huyen", "zip"]
+}

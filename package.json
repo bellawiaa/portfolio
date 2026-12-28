@@ -1,0 +1,13 @@
+{
+  "name": "bella-bui-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node images.mjs",
+    "build": "node build.mjs",
+    "preview": "node build.mjs --preview"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}
