@@ -27,3 +27,11 @@ npm run preview   # ra thư mục preview/, cả web trong một file để xem 
 4. Chạy `npm run images` rồi `npm run build`.
 
 Trang Work, nút project tiếp theo và menu bên trái tự cập nhật.
+
+## Two languages
+
+Pages are written in English. `content/vi.json` holds the Vietnamese for every line: the English text exactly as it stands on the page, then the translation. The build makes the Vietnamese pages under `/vi/` and prints every line that has no translation yet (it stays in English until then). The landing headline (`lines` in `content/pages/landing.json`) is never translated. Vietnamese titles are sized by the build so that accents and longer words never touch their neighbours; `src/letters.json` holds the letter widths it uses.
+
+## Motion
+
+Everything is in `src/main.js`, one part per effect: letters of the big titles, pictures opening, titles leaning while scrolling, the red square at the mouse, squares behind the mouse, the chessboard between pages, THE VAULT opening up, and the wave through NOW IT'S YOUR MOVE. All of it is off for visitors who ask their device for less motion.
