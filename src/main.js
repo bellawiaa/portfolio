@@ -31,7 +31,7 @@ stage.addEventListener('wheel', (e) => {
   by(e.deltaY * (e.deltaMode === 1 ? 32 : e.deltaMode === 2 ? innerWidth : 1.2));
 }, { passive: false });
 addEventListener('keydown', (e) => {
-  if (phone.matches || e.altKey || e.ctrlKey || e.metaKey || e.target.closest('input, iframe')) return;
+  if (phone.matches || e.altKey || e.ctrlKey || e.metaKey || e.target.closest('iframe')) return;
   const page = stage.clientWidth * 0.85;
   const move = { ArrowRight: 240, ArrowDown: 240, ArrowLeft: -240, ArrowUp: -240, PageDown: page, PageUp: -page }[e.key]
     ?? (e.key === ' ' && !e.target.closest('button, a') ? (e.shiftKey ? -page : page) : undefined);
@@ -150,7 +150,7 @@ if (mouse.matches && !calm.matches) {
     look(e.target); if (!run) run = requestAnimationFrame(follow);
     const s = innerHeight / 9; const c = Math.floor((e.clientX + stage.scrollLeft) / s); const r = Math.floor(e.clientY / s);
     if (`${c},${r}` === cell) return; cell = `${c},${r}`; const view = document.getElementById('view');
-    if ((c + r) % 2 || !view || view.dataset.slug === 'contact' && e.target.closest('form')) return;
+    if ((c + r) % 2 || !view) return;
     const d = Object.assign(document.createElement('i'), { className: 'trail' }); d.style.cssText = `left:${c * s}px;top:${r * s}px;width:${s}px;height:${s}px`; view.append(d);
     d.animate([{ opacity: 0.08 }, { opacity: 0 }], { duration: 1400, easing: 'ease-out', fill: 'forwards' }).finished.then(() => d.remove());
   }, { passive: true });
@@ -268,17 +268,6 @@ function wakeUp() {
     if (PREVIEW) { const a = Object.assign(document.createElement('a'), { href: `https://vimeo.com/${b.dataset.vimeo}/${b.dataset.hash}`, target: '_blank', rel: 'noopener' }); a.click(); return; }
     const f = document.createElement('iframe'); f.src = `https://player.vimeo.com/video/${b.dataset.vimeo}?${q}&autoplay=1&dnt=1`; f.allow = 'autoplay; fullscreen; picture-in-picture'; f.title = b.getAttribute('aria-label'); b.replaceWith(f); f.focus();
   }));
-  const form = view.querySelector('.letter');
-  form?.addEventListener('submit', (e) => {
-    e.preventDefault(); const v = Object.fromEntries(new FormData(form)); const say = form.querySelector('.status'); const words = JSON.parse(form.dataset.say);
-    const fill = (s, o) => s.replace(/\[([^\]]*\{(\w+)\}[^\]]*)\]/g, (_, all, id) => (o[id]?.trim() ? all : '')).replace(/\{(\w+)\}/g, (_, id) => o[id]);
-    const need = ['name', 'project', 'email'].map((id) => form.elements[id]); const mail = form.elements.email;
-    need.forEach((i) => i.classList.toggle('bad', !i.value.trim())); if (!/^\S+@\S+\.\S+$/.test(mail.value.trim())) mail.classList.add('bad');
-    const bad = form.querySelector('.bad'); if (bad) { say.textContent = words.missing; bad.focus(); return; }
-    say.textContent = fill(words.open, { email: form.dataset.to.toUpperCase() });
-    location.href = `mailto:${form.dataset.to}?subject=${encodeURIComponent(fill(words.subject, v))}&body=${encodeURIComponent(fill(words.letter, v))}`;
-  });
-
   const side = document.getElementById('side');
   if (side) {
     const jumps = [...side.querySelectorAll('[data-jump]')];
@@ -327,7 +316,7 @@ let clicked = false; let lastSpot = 0;
 const here = () => (phone.matches ? scrollY : stage.scrollLeft);
 const hashKey = () => { const k = location.hash.slice(1) || 'home'; return document.querySelector(`template[data-view="${CSS.escape(k)}"]`) ? k : 'home'; };
 document.addEventListener('click', (e) => {
-  const a = e.target.closest('a'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target) return;
+  const a = e.target.closest('a'); if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || a.target || a.hasAttribute('download')) return;
   if (a.dataset.jump) { e.preventDefault(); goTo(sectionLeft(a.dataset.jump)); return; }
   if (a.classList.contains('skip')) return;
   if (a.dataset.lang) { sessionStorage.setItem('spot', phone.matches ? scrollY / document.documentElement.scrollHeight : stage.scrollLeft / stage.scrollWidth); return; } // the other language opens at the same spot

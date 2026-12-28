@@ -1,6 +1,6 @@
 // Turns content/*.json into static pages. Run: node build.mjs            -> dist/ (the real website)
 //                                              node build.mjs --preview  -> preview/ (every page inside one file)
-import { readFile, writeFile, mkdir, rm, cp, access } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm, cp, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 
@@ -159,12 +159,12 @@ function openingLetters(text, from, step) {
 }
 const fitBig = (en) => Math.min(1.1, emWidth(en) / emWidth(t(en))).toFixed(3);
 const peek = () => (PREVIEW ? '' : pages['the-vault'].sections.flatMap((s) => s.items).filter((o) => o.t === 'img' && sizes[o.img]).filter((_, i, a) => i % Math.ceil(a.length / 8) === 0).map((o) => { const [w] = sizes[o.img].widths; return `${BASE}img/${o.img}${w === sizes[o.img].widths.at(-1) ? '' : `-${w}`}.webp`; }).join(' '));
-const SAY = {
-  missing: 'ONE MORE THING: YOUR NAME, YOUR PROJECT AND AN EMAIL I CAN REPLY TO.',
-  open: 'YOUR EMAIL APP SHOULD OPEN WITH THIS LETTER. IF NOT, WRITE TO {email}.',
-  subject: 'A project from {name}',
-  letter: 'Dear Bella,\n\nMy name is {name}.\nI’m working on {project}.\n[I need help with {help}.\n][Ideally by {date}.\n]\nWrite back to me at {email}.', // [ ] = left out when that field is empty
-};
+const files = new Set(await readdir('public', { recursive: true }));
+function way(r) { // one line on the contact page; the resumé only shows once its file is in public/
+  const file = r.resume?.[lang]; if (file && !files.has(path.normalize(file))) return '';
+  const link = r.mail ? `href="mailto:${site.email}"` : file ? `href="${BASE}${file}" download` : `href="${site.social.find((s) => s.name === r.social).url}" target="_blank" rel="noopener"`;
+  return `<a ${link}><span>${esc(r.label)}</span><b>${esc(r.mail ? site.email.toUpperCase() : r.text)}</b></a>`;
+}
 const views = {
   landing(d) {
     const D = source.landing;
@@ -192,9 +192,7 @@ ${pages['the-vault'] ? `<section class="sec art-vault" style="--sw:1640"><h2><a 
   'the-vault'(d) { return d.sections.map((s) => `<section class="sec" id="${s.id}" style="--sw:${s.width}">${items(s.items)}</section>`).join('\n'); },
   contact(d) {
     return `<section class="contact"><h1 class="big-move" style="--fit:${fitBig(source.contact.big)}" aria-label="${esc(d.big)}">${roll(d.big)}</h1>
-<form class="letter" data-to="${site.email}" data-say="${esc(JSON.stringify({ missing: t(SAY.missing), open: t(SAY.open), subject: t(SAY.subject), letter: t(SAY.letter) }))}" novalidate><p class="hello">${esc(d.hello)}</p>${d.fields.map((f) => `<label><span>${esc(f.label)}</span><input id="f-${f.id}" name="${f.id}" type="${f.type ?? 'text'}" placeholder="${esc(f.hint)}" autocomplete="${f.autocomplete ?? 'off'}"></label>`).join('')}
-<button class="send" type="submit">${esc(d.send)}</button><p class="status" role="status"></p></form>
-<div class="reach">${mail}${social()}</div></section>`;
+<ul class="ways">${d.rows.map(way).filter(Boolean).map((r) => `<li>${r}</li>`).join('')}</ul></section>`;
   },
 };
 
