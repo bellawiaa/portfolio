@@ -39,7 +39,7 @@
    "label": "SEASONAL MENU",
    "items": [
     { "t": "title", "x": 0, "y": 104, "w": 532, "h": 332, "size": 190, "text": "EAT THE\nSEASON", "lh": 0.95 },
-    { "t": "text", "x": 0, "y": 826, "w": 400, "h": 42, "size": 13, "text": "THREE SEASONAL MENUS, EACH WITH ITS OWN LIGHT.", "wrap": true },
+    { "t": "text", "x": 0, "y": 784, "w": 400, "h": 84, "size": 13, "text": "THREE SEASONAL MENUS, EACH WITH ITS OWN LIGHT. SUMMER AUTUMN AND AUTUMN WINTER WERE SHOT BY ME AND MÙA’S SENIOR DESIGNER.", "wrap": true },
     { "t": "title", "x": 612, "y": 695, "w": 209, "h": 173, "size": 64, "text": "SUMMER\nAUTUMN\n2026", "lh": 0.95 },
     { "t": "img", "x": 857, "y": 68, "w": 548.5, "h": 832, "img": "mua/key-visual-summer-autumn" },
     { "t": "img", "x": 1417.5, "y": 68, "w": 548.5, "h": 832, "img": "mua/menu-summer-autumn" },

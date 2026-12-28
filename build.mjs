@@ -166,7 +166,7 @@ const shell = (slug, body, extra = '') => `<!DOCTYPE html>
 <title>${esc(slug === 'landing' ? pages[slug].title : `${pages[slug].title} | ${site.name}`)}</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="${esc(pages[slug].description ?? site.description)}">
-${PREVIEW ? '<meta name="claude:search" content="Private preview of a graphic designer\'s portfolio website. Pages scroll sideways on a computer and downwards on a phone, in cream, black and red with large condensed capitals.">\n<meta name="robots" content="noindex">' : `<meta property="og:title" content="${esc(pages[slug].title)}"><meta property="og:description" content="${esc(pages[slug].description ?? site.description)}"><meta property="og:type" content="website">`}
+${PREVIEW ? '<meta name="claude:search" content="Private preview of a graphic designer\'s portfolio website. Pages scroll sideways on a computer and downwards on a phone, in cream, black and red with large condensed capitals.">\n<meta name="robots" content="noindex">' : `<meta property="og:title" content="${esc(pages[slug].title)}"><meta property="og:description" content="${esc(pages[slug].description ?? site.description)}"><meta property="og:type" content="website">${site.url ? `<meta property="og:url" content="${site.url}${url(slug)}"><link rel="canonical" href="${site.url}${url(slug)}"><meta property="og:image" content="${site.url}${BASE}share.jpg"><meta name="twitter:card" content="summary_large_image">` : ''}`}
 <meta name="theme-color" content="#fbf8f4">
 <link rel="icon" href="${BASE}icon.svg" type="image/svg+xml">
 <link rel="preload" href="${BASE}fonts/big-shoulders-latin.woff2" as="font" type="font/woff2" crossorigin>
