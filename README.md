@@ -28,10 +28,10 @@ npm run preview   # ra thư mục preview/, cả web trong một file để xem 
 
 Trang Work, nút project tiếp theo và menu bên trái tự cập nhật.
 
-## Two languages
+## Hai thứ tiếng
 
-Pages are written in English. `content/vi.json` holds the Vietnamese for every line: the English text exactly as it stands on the page, then the translation. The build makes the Vietnamese pages under `/vi/` and prints every line that has no translation yet (it stays in English until then). The landing headline (`lines` in `content/pages/landing.json`) is never translated. Vietnamese titles are sized by the build so that accents and longer words never touch their neighbours; `src/letters.json` holds the letter widths it uses.
+Các trang viết bằng tiếng Anh. `content/vi.json` giữ bản tiếng Việt của từng câu: bên trái là câu tiếng Anh y hệt trên trang, bên phải là câu dịch. Lúc build, các trang tiếng Việt nằm trong `/vi/`; câu nào chưa có bản dịch thì build in ra và câu đó tạm hiện tiếng Anh. Câu headline ở landing (`lines` trong `content/pages/landing.json`) luôn giữ tiếng Anh. Cỡ chữ tiêu đề tiếng Việt do build tự tính, để dấu và chữ dài không đụng thứ bên cạnh (`src/letters.json` là bề rộng từng chữ cái).
 
-## Motion
+## Animation
 
-Everything is in `src/main.js`, one part per effect: letters of the big titles, pictures opening, titles leaning while scrolling, the red square at the mouse, squares behind the mouse, the chessboard between pages, THE VAULT opening up, and the wave through NOW IT'S YOUR MOVE. All of it is off for visitors who ask their device for less motion.
+Tất cả nằm trong `src/main.js`, mỗi hiệu ứng một đoạn có ghi chú. Ai bật chế độ giảm chuyển động trên máy thì mọi hiệu ứng tự tắt.
